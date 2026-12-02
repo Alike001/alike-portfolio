@@ -63,3 +63,13 @@ The owner asked for a simpler, easier portfolio and corrected his current locati
 **Leading direction:** an editorial personal page on an off-white canvas, with dark green used for actions and the actual project screens providing most of the color. Use the portrait once in the opening, plain language, and narrow text measures. Preserve the three-state Telya viewer because it shows actual behavior. Keep motion tied to an entered project, selected Telya state or hovered action. Do not reuse Minimalissimo's composition or LocalCan's visual identity; borrow their content clarity.
 
 **Content hierarchy:** identity and contact, Telya, three short project rows, background, three merged upstream PRs, writing and contact. Remove the numerical proof banner, giant decorative counts and repeated case-study framing. Label team work and testnet limits accurately. Location means current residence, so use Ogun State; Lagos State University remains the education fact.
+
+## Fourth pass — owner-directed personal layout (2 December 2026)
+
+The owner rejected the third pass as too large and formal, and supplied a screenshot of a simpler personal site: a centered content column, compact capsule navigation, small avatar, direct name and role, generous whitespace, and one clear contact action. This is the decisive reference for the current design.
+
+**Adapted principles:** a narrow framed page, a small circular portrait, a plain role headline, short introductory copy, compact navigation, and restrained color. The user's own portrait and name, red accent from the portrait, factual project screens, and Telya's three selectable testnet states make the page specific to Alike. The reference site's exact type, avatar, icon navigation and hero composition were not copied.
+
+**Information order:** role and contact first; Telya as the main interactive project; two team hackathon projects in a small image grid; Signet as a clearly marked proof of concept; background and current location; verified upstream contributions; selected writing; contact. The GitHub account bio and profile README now omit Ogun State because the separate location field already displays it. The portfolio mentions Ogun State once in the About section.
+
+**Motion:** selecting a Telya state changes a real screen with a short transition; buttons and cards respond to hover. The page has no automatic scrolling, looping slideshow or scroll-triggered content hiding. Reduced-motion settings remove the screen transition and hover motion.

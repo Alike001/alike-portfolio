@@ -1,20 +1,13 @@
-"use client";
-
-import { useState } from "react";
-
-const links = [["Work", "#work"], ["Open source", "#open-source"], ["About", "#about"], ["Writing", "#writing"]];
-
 export default function Navbar() {
-  const [open, setOpen] = useState(false);
-  return <header className="site-nav-shell">
-    <div className="nav-inner shell">
-      <a className="nav-mark" href="#top" aria-label="Alike, back to top">ALIKE<span>001</span></a>
-      <nav className={`nav-links ${open ? "nav-open" : ""}`} aria-label="Main navigation">
-        {links.map(([label, href]) => <a href={href} key={href} onClick={() => setOpen(false)}>{label}<span aria-hidden="true">↗</span></a>)}
-        <a className="nav-mobile-contact" href="#contact" onClick={() => setOpen(false)}>Contact<span aria-hidden="true">↗</span></a>
-      </nav>
-      <a className="nav-contact" href="#contact">LET&apos;S TALK <span aria-hidden="true">↗</span></a>
-      <button className="nav-menu" type="button" aria-expanded={open} aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((value) => !value)}>{open ? "CLOSE" : "MENU"}<span aria-hidden="true">{open ? "×" : "+"}</span></button>
-    </div>
+  return <header className="site-header">
+    <nav className="nav-pill" aria-label="Main navigation">
+      <a className="nav-brand" href="#top" aria-label="Alike, back to top">alike<span>.</span></a>
+      <span className="nav-separator" aria-hidden="true" />
+      <a href="#work">Work</a>
+      <a className="nav-optional" href="#about">About</a>
+      <a className="nav-optional" href="#writing">Writing</a>
+      <a className="nav-optional" href="https://github.com/Alike001" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a className="nav-cta" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>;
 }
