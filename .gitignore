@@ -4,3 +4,5 @@ out
 .vercel
 *.log
 .git-data
+.playwright-mcp/
+.thoughts/

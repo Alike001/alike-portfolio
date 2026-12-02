@@ -1,39 +1,23 @@
-# Alike — Personal Portfolio
+# Alike — portfolio
 
-Portfolio of **Hammed Ali Oyeleye**, a software and Web3 developer building practical applications across payments, security, and smart contracts.
+The portfolio of **Hammed Ali Oyeleye (Alike)**, a frontend and blockchain engineer in Lagos, Nigeria.
 
-**Live site:** https://iamalikex.tech
+**Live site:** https://iamalikex.tech/
 
-This site retains its original dark indigo/cyan design, animated hero, timeline, skills grid, project cards, writing and contact sections.
+The site leads with selected work: [Zecceipt](https://github.com/Alike001/zecceipt), [ReserveRail](https://github.com/Alike001/reserverail-hsk), and [Signet](https://github.com/Alike001/signet). It also shows other projects, merged open-source contributions, education, writing, and a direct contact path. Team work, testnet pilots, and bounty awards are labeled precisely.
 
-## Selected work
+The [design research](docs/portfolio-design-research.md) explains the reference sites, content order, and visual decisions behind this redesign.
 
-- **[Zecceipt](https://github.com/Alike001/zecceipt)** — Zcash Testnet merchant invoice verification and shareable receipts. **1st place, Zcash Mini Hackathon (team), August 2026.**
-- **[ReserveRail](https://github.com/Alike001/reserverail-hsk)** — reserve-backed issuance and redemption testnet pilot for HSK Chain. **3rd place, EAG Hackathon HSK track (team), August 2026.**
-- **[SaySure](https://github.com/Alike001/saysure)** — buyer-controlled payment-request review and passkey-backed consent.
-- **[OyaCheck](https://github.com/Alike001/oyacheck)** — link and message safety explanations in English and Nigerian Pidgin.
-- **[Signet](https://github.com/Alike001/signet)** — Ledger-backed transaction signing for an MCP agent workflow.
-
-## Upstream open source
-
-- [Ethereum.org PR #19742](https://github.com/ethereum/ethereum-org-website/pull/19742) — clarified ambiguous app descriptions (merged).
-- [Erigon PR #26084](https://github.com/erigontech/erigon/pull/26084) — non-empty CLI exit errors (merged).
-- [Erigon PR #26083](https://github.com/erigontech/erigon/pull/26083) — Windows CI crash-recovery test reliability (merged).
-
-## Development
-
-Next.js 14 App Router, Tailwind CSS, Framer Motion and React Icons.
+## Local development
 
 ```bash
 npm ci
+npm run dev
 npm run lint
 npm run build
-npm run dev
 ```
 
-Content is maintained in `data/projects.js`, `data/journey.js`, `data/skills.js`, and `components/Writing.jsx`. Each page section has a corresponding component in `components/`.
-
-Project links point to public repositories or test/demo deployments where available. Testnet applications are not represented as production financial services.
+Built with Next.js 15 and React. The page is in `app/page.js`, styles are in `app/globals.css`, project content is in `data/projects.js`, and images are in `public/images/`.
 
 ## Contact
 
