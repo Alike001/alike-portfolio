@@ -46,4 +46,20 @@ The previous light, cream and serif treatment made the site readable but too fam
 - Say team-built for Telya, Zecceipt and ReserveRail; do not invent Alike's exact individual role or product usage numbers.
 - Never call testnet money real money. Link the public Telya transaction only as testnet proof.
 - Signet remains a project and is described by its function without an award claim.
-- The photo is delivered as `/home/ali/Desktop/Alike-GitHub-Profile-Photo.jpg` (500×500, under 1 MB), with a high-resolution PNG alongside it. GitHub's account photo still requires a signed-in settings upload; the available browser redirects to sign-in.
+- The photo is delivered as `/home/ali/Desktop/Alike-GitHub-Profile-Photo.jpg` (500×500, under 1 MB), with a high-resolution PNG alongside it. The owner has since updated the GitHub account avatar in settings.
+
+## Third pass — simplify for faster reading (2 December 2026)
+
+The owner asked for a simpler, easier portfolio and corrected his current location to Ogun State, Nigeria. The older dark-gallery pass used oversized type, three separate proof numbers and long project chapters. It made the work feel dramatic but required too much scanning.
+
+### Research and reference lock
+
+- [Mobbin's public personal-website collection](https://mobbin.com/explore/sites/categories/website-personal) surfaces portfolio, minimal and black-and-white examples. Individual screens require a Mobbin sign-in, so only the public category and tags informed this pass.
+- [Minimalissimo](https://minimalissimo.com), Refero style `cf246cae-34d9-42e3-8686-5f07fe68322a`: light canvas, regular grotesk and generous whitespace let real imagery carry interest.
+- [LocalCan](https://localcan.com), Refero style `2061b03f-4d5e-4805-93c0-b40f9d2d7456`: a developer-facing page uses real interface images and short technical labels to make complex work approachable.
+- [Josh Comeau's portfolio guide](https://storage.googleapis.com/joshwcomeau/building-an-effective-dev-portfolio.pdf): place an introduction, selected projects and a contact method on the homepage.
+- The GitHub profile screenshots supplied by the owner reinforce a direct identity, concise roles, visible project links and an easy way to connect.
+
+**Leading direction:** an editorial personal page on an off-white canvas, with dark green used for actions and the actual project screens providing most of the color. Use the portrait once in the opening, plain language, and narrow text measures. Preserve the three-state Telya viewer because it shows actual behavior. Keep motion tied to an entered project, selected Telya state or hovered action. Do not reuse Minimalissimo's composition or LocalCan's visual identity; borrow their content clarity.
+
+**Content hierarchy:** identity and contact, Telya, three short project rows, background, three merged upstream PRs, writing and contact. Remove the numerical proof banner, giant decorative counts and repeated case-study framing. Label team work and testnet limits accurately. Location means current residence, so use Ogun State; Lagos State University remains the education fact.

@@ -6,7 +6,7 @@ export const metadata = {
   metadataBase: new URL("https://iamalikex.tech"),
   alternates: { canonical: "/" },
   title: "Alike — Frontend & Blockchain Engineer",
-  description: "Hammed Ali Oyeleye is a frontend and blockchain engineer in Lagos. Explore Telya, Zecceipt, ReserveRail, Signet, open-source work and writing.",
+  description: "Hammed Ali Oyeleye is a frontend and blockchain engineer based in Ogun State, Nigeria. Explore Telya, Zecceipt, ReserveRail, Signet, open-source work and writing.",
   openGraph: {
     title: "Alike — Frontend & Blockchain Engineer",
     description: "Real interfaces, smart contract work, public testnet evidence and open-source contributions by Hammed Ali Oyeleye.",

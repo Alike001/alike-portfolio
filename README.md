@@ -1,6 +1,6 @@
 # Alike — portfolio
 
-The portfolio of **Hammed Ali Oyeleye (Alike)**, a frontend and blockchain engineer in Lagos, Nigeria.
+The portfolio of **Hammed Ali Oyeleye (Alike)**, a frontend and blockchain engineer based in Ogun State, Nigeria.
 
 **Live site:** https://iamalikex.tech/
 
