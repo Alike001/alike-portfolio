@@ -1,51 +1,49 @@
-# Portfolio redesign direction — 2 December 2026
+# Portfolio direction, second pass — 2 December 2026
 
-## Audience and goal
+## Why the first redesign needed another pass
 
-This site should help a hiring manager or collaborator see Alike as a frontend and blockchain engineer, inspect real work quickly, understand what was built and in what context, and contact him without searching. The user confirmed that he completed Web3Bridge's 16-week blockchain engineering program, earned a Physics degree from Lagos State University, participates in hackathons, contributes to open source, and is looking for opportunities.
+The previous light, cream and serif treatment made the site readable but too familiar. Every main project used the same split card; Telya was reduced to a short secondary card despite being the most substantial recent build. The top of the page did not reveal Alike's visual identity strongly enough. An unwanted secondary project is removed, and Signet is described by its approval flow. The GitHub account avatar also belongs in the account photo field, not inside the profile README.
 
-## Evidence checked
+## Sources inspected
 
-- Live site: https://iamalikex.tech/ — name and typography are clear, but the current section order puts About, Journey and Skills before projects. Project cards are primarily text, and article cards link to the Medium home instead of individual pieces.
-- GitHub profile and project repositories: https://github.com/Alike001, https://github.com/Alike001/zecceipt, https://github.com/Alike001/reserverail-hsk, https://github.com/Alike001/signet, https://github.com/Alike001/telya. Project descriptions distinguish team work, testnet prototypes, and Signet's Ledger bounty.
-- GitHub's portfolio guidance recommends a short bio, best projects, useful repository details, and working links: https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume
-- Nielsen Norman Group's portfolio research favors scannable case studies that explain context, process, visuals and outcomes: https://www.nngroup.com/articles/ux-design-portfolios/
-- Refero styles inspected: Dylan Brouwer (`4002933e-e3a1-4cf6-81f3-811e07386cb6`), Firecrawl (`65cb9c89-e617-4393-b0e0-e473c907b4d0`), Sourcegraph (`243e5bba-b6bc-483d-9a0b-6413968ba15c`), and Josephmark (`8325ac5f-c044-4b27-98fb-b16b09a75a00`).
+- User screenshots of [Alike's GitHub profile](https://github.com/Alike001) and a friend's profile: the friend's account photo, concise role, experience summary and clear connection paths are useful; its broken stats images and empty streak claims should not be copied.
+- [Telya repository](https://github.com/Alike001/telya): Team Bravo build for Stellar Buildathon 2026. The public demo runs on Stellar Testnet and Base Sepolia; no real money moves. Text or voice payment requests, passkey approval, verified receipts, cross-chain routes and an Agent Pass with an on-chain limit are documented. The README distinguishes proved routes from unfinished ones and links to testnet transactions.
+- [Büro / Burocratik](https://burocratik.com), Refero style `51ac689d-896e-4318-8e15-6bf8e8e58750`: stark layout, cinematic proof imagery, large regular grotesk, asymmetric composition, very little card chrome.
+- [Channel Studio](https://channel.studio), Refero style `18a6de39-5549-40f5-87bd-c247e6ff5426`: black gallery, silver type, compact factual captions, large media panels, color mainly inside projects.
+- [Swash](https://swashmotion.com), Refero style `51476eb9-9095-44e3-9d8c-4daed53724c8`: animation tied to a working preview or control rather than constant decorative movement.
+- [Ripple case study screen](https://ripple.com/customer-case-study/moneymatch/) via Refero: a specific goal, product demonstration and concrete outcomes are easier to scan than a list of technologies.
+- [Nielsen Norman Group portfolio guidance](https://www.nngroup.com/articles/ux-design-portfolios/): show context, process, visuals and outcomes in scannable case studies.
+- [web.dev motion accessibility](https://web.dev/learn/accessibility/motion): allow user control, respect reduced-motion settings and avoid unnecessary loops.
 
-## Chosen concept
+## Reference lock
 
-**A technical editorial portfolio with a human face.** Use a cool pale workbench canvas, large compact type, exposed rules and numbered work, and a dark navy proof section. The new portrait adds a recognizable maroon signal that can be used sparingly in links and small highlights. Real screenshots from the user's public projects provide the strongest color and evidence.
+**Primary: Channel Studio's dark exhibition.** Preserve a near-black continuous canvas, silver regular grotesk type, project names as the rare warm accent, actual large media and restrained typographic navigation. The page should feel like a gallery of working systems, not a stack of feature cards.
 
-### Reference lock
+**Borrow from Büro:** purposeful asymmetry, near-full-width screenshots, thin factual captions, and numbered proof rows with meaningful quantities only. Keep Telya's own green inside its screenshots and walkthrough, not as a global theme.
 
-- **Primary: Firecrawl.** Preserve the light technical workbench, tiny mono markings, almost invisible ruled panels, and the alternation between spacious introductions and dense proof.
-- **Secondary: Dylan Brouwer.** Borrow exposed grid alignment, oversized straightforward headline, compact metadata and numbered work. Do not copy its orange palette or massive footer lettering.
-- **Secondary: Sourcegraph.** Use a dark technical proof chapter with real interfaces and precise evidence. Do not reuse its coral token or decorative perspective grid.
-- **Media role: Josephmark.** Let project imagery carry the work section rather than filling equal cards with generic text. Do not copy its black studio identity.
+**Borrow from Swash:** one interactive demonstration whose motion follows user action. Do not borrow its green brand system or orbit artwork.
 
-### Decision ledger
+**Do not repeat:** cream/serif headline plus one italic word, identical split cards, decorative gradient glows, arbitrary statistics, fake terminal decoration, or auto-playing animation that competes with content.
 
-| Decision | Source | Role in this site |
-| --- | --- | --- |
-| Lead with role, face and work | User's career goal, current-site audit, GitHub profile guidance | Give an immediate answer to who Alike is and what he builds |
-| Work follows hero | Current-site audit, NN/g scannability | Show proof before biography and long skill inventory |
-| Real project screenshots | Refero media guidance and public project demos | Allow visitors to judge actual interfaces and outcomes |
-| Team/testnet/bounty labels | Project repositories and user correction | Keep every achievement truthful and understandable |
-| Direct article URLs | Public Medium profile | Make writing cards open the promised article |
-| Maroon signal from portrait | User's own image | Make the identity recognizable without copying a reference palette |
+## New content order
 
-## Information architecture
+1. **Identity opening:** large ALIKE wordmark, real portrait, direct role and availability. A clear work action.
+2. **Telya lead story:** explain the problem in one sentence; let visitors step through three real product states (home, delivered receipt, on-chain Agent Pass refusal). Label every state as testnet and link to source, live demo and a verified transaction. A guided viewer changes real screenshots; it does not initiate a payment.
+3. **Other selected work:** Zecceipt (verified Zcash Testnet receipt, team first place), ReserveRail (HSK testnet pilot, team third place), Signet (human Ledger approval path, no award language). Each gets its own layout and a direct repository or demo link.
+4. **Open source:** link three merged pull requests by their actual titles.
+5. **About, writing and contact:** completed Web3Bridge training, Physics degree, skills in context, direct Medium articles, clear availability and email.
 
-1. **Hero:** Alike's name, frontend and blockchain engineering role, one concrete sentence, availability, portrait, work and contact actions.
-2. **Selected work:** Three large project stories — Zecceipt, ReserveRail, Signet — with factual status and direct code/demo links. Telya and OyaCheck follow as additional work.
-3. **Open source:** Direct links to merged Ethereum.org and Erigon pull requests.
-4. **About and toolkit:** Physics degree, completed Web3Bridge study, focus areas, short tool list.
-5. **Writing:** Three real Medium posts with direct URLs.
-6. **Contact:** Email and recognizable cross-platform Alike links.
+## Motion contract
 
-## Implementation rules
+- Opening letters and portrait reveal once, under one second, to establish hierarchy.
+- A thin progress indicator follows the actual page scroll. Media enters when first visible; it is readable with JavaScript disabled.
+- Telya's viewer changes screen and explanatory copy when a visitor selects a state. A play/pause control can advance the viewer; it never performs a transaction. Transition duration stays under 500 ms.
+- Signet's approval path draws when visible, reinforcing the human authorization sequence.
+- All nonessential motion stops under `prefers-reduced-motion: reduce`; controls remain operable and content stays visible.
 
-- Prioritize legible content and real work over animation. Use only restrained hover motion and respect reduced-motion settings.
-- Every project should state team or independent context and testnet/pilot limitations where applicable. Do not invent personal role or production usage.
-- Use accessible semantic headings, visible focus, descriptive image alt text, mobile navigation and responsive image sizes.
-- Use the generated portrait on the site and in the GitHub profile README. GitHub's account avatar still needs website upload because the available API does not provide an avatar update operation.
+## Accuracy rules
+
+- Say team-built for Telya, Zecceipt and ReserveRail; do not invent Alike's exact individual role or product usage numbers.
+- Never call testnet money real money. Link the public Telya transaction only as testnet proof.
+- Signet remains a project and is described by its function without an award claim.
+- The photo is delivered as `/home/ali/Desktop/Alike-GitHub-Profile-Photo.jpg` (500×500, under 1 MB), with a high-resolution PNG alongside it. GitHub's account photo still requires a signed-in settings upload; the available browser redirects to sign-in.

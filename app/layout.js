@@ -1,13 +1,15 @@
+import "@fontsource-variable/inter";
+import "@fontsource-variable/space-grotesk";
 import "./globals.css";
 
 export const metadata = {
   metadataBase: new URL("https://iamalikex.tech"),
   alternates: { canonical: "/" },
   title: "Alike — Frontend & Blockchain Engineer",
-  description: "Hammed Ali Oyeleye is a frontend and blockchain engineer in Lagos, building clear interfaces, smart contracts, and practical Web3 tools.",
+  description: "Hammed Ali Oyeleye is a frontend and blockchain engineer in Lagos. Explore Telya, Zecceipt, ReserveRail, Signet, open-source work and writing.",
   openGraph: {
     title: "Alike — Frontend & Blockchain Engineer",
-    description: "Portfolio of Hammed Ali Oyeleye. Frontend, blockchain engineering, hackathon projects, writing and open-source work.",
+    description: "Real interfaces, smart contract work, public testnet evidence and open-source contributions by Hammed Ali Oyeleye.",
     url: "https://iamalikex.tech/",
     siteName: "Alike",
     type: "website",

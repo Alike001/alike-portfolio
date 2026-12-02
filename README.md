@@ -4,9 +4,9 @@ The portfolio of **Hammed Ali Oyeleye (Alike)**, a frontend and blockchain engin
 
 **Live site:** https://iamalikex.tech/
 
-The site leads with selected work: [Zecceipt](https://github.com/Alike001/zecceipt), [ReserveRail](https://github.com/Alike001/reserverail-hsk), and [Signet](https://github.com/Alike001/signet). It also shows other projects, merged open-source contributions, education, writing, and a direct contact path. Team work, testnet pilots, and bounty awards are labeled precisely.
+The site leads with [Telya](https://github.com/Alike001/telya), a team-built public testnet payment app, then [Zecceipt](https://github.com/Alike001/zecceipt), [ReserveRail](https://github.com/Alike001/reserverail-hsk), and [Signet](https://github.com/Alike001/signet). It also shows merged open-source contributions, education, writing, and a direct contact path. Team work and testnet pilots are labeled precisely.
 
-The [design research](docs/portfolio-design-research.md) explains the reference sites, content order, and visual decisions behind this redesign.
+The [design research](docs/portfolio-design-research.md) explains the reference sites, content order, factual checks, and motion decisions behind this redesign.
 
 ## Local development
 
